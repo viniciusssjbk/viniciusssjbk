@@ -19,7 +19,7 @@
 </td>
 <td width="37%" align="center" valign="middle">
 
-<img src="fundo_02.jpg" vwidth="100%" alt="Hollow Knight animated"/>
+<img src="fundo_02.jpg" width="100%" alt="Hollow Knight animated"/>
 
 </td>
 </tr>
