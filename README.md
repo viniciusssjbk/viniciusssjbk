@@ -56,13 +56,7 @@ Sistemas e robótica
 
 </div>
 
-<div align="center">
 
-THE JOURNEY DOES NOT END HERE.
-
-O conhecimento é um reino sem fronteiras.
-
-<br/>
 
 <a href="https://viniciusssjbk.github.io/">
   <img src="https://img.shields.io/badge/ENTRAR%20NO%20MEU%20PORTFÓLIO-263F4B?style=for-the-badge&logo=googlechrome&logoColor=E5E9E8" />
