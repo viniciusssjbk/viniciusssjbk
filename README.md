@@ -19,7 +19,7 @@
 </td>
 <td width="37%" align="center" valign="middle">
 
-<img src="https://giffiles.alphacoders.com/221/221985.gif" vwidth="100%" alt="Hollow Knight animated"/>
+<img src="fundo.gif" vwidth="100%" alt="Hollow Knight animated"/>
 
 </td>
 </tr>
