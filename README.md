@@ -1,103 +1,100 @@
-<div align="center">
+ <table>
+<tr>
+<td width="62%" valign="middle">
 
-<a href="https://gifs.alphacoders.com/gifs/view/35055">
-<img src="https://giffiles.alphacoders.com/350/35055.gif" width="100%" alt="Monkey D. Luffy — One Piece"/>
+<h1>VINICIUS SANTOS</h1>
+
+<strong>COMPUTER SCIENCE · ROBOTICS · EXPLORATION</strong>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&duration=3000&pause=1000&color=F0B36B&width=410&lines=Explorando+novas+ideias...;Construindo+novas+possibilidades;Computer+Science+%7C+Robotics" alt="Apresentação animada"/>
+
+<br/>
+
+<a href="https://viniciusssjbk.github.io/">PORTFÓLIO</a>   ·  
+<a href="https://github.com/viniciusssjbk">GITHUB</a>   ·  
+<a href="https://www.linkedin.com/in/vinicius-santos-4654a2320/">LINKEDIN</a>
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<a href="https://gifs.alphacoders.com/gifs/view/35066">
+<img src="https://giffiles.alphacoders.com/350/35066.gif" width="100%" alt="Luffy — One Piece"/>
 </a>
 
-<br/>
+</td>
+</tr>
+</table>
 
-VINICIUS SANTOS DE OLIVEIRA
-
-COMPUTER SCIENCE · ROBOTICS · EXPLORATION
-
-Um mundo inteiro para descobrir. Infinitas possibilidades para construir.
-
-<br/>
-
-PORTFÓLIO　·　GITHUB　·　LINKEDIN
-
-</div>
-
-🧭 DIÁRIO DE BORDO
+SOBRE MIM
 
 Sou estudante de Ciência da Computação na FEI, com formação técnica em Informática para Internet pela ETEC Lauro Gomes.
 
-Gosto de entender como as coisas funcionam, investigar problemas e transformar ideias em soluções. Meus interesses passam por programação, matemática, robótica, inteligência artificial e exploração científica.
+Minha curiosidade está em compreender como sistemas complexos funcionam. Tenho interesse por programação, matemática, robótica, inteligência artificial e investigação científica.
 
-Atualmente, faço parte da RoboFEI Humanoide, participando do desenvolvimento e da manutenção de software para robótica.
+Atualmente, faço parte da RoboFEI Humanoide, participando do desenvolvimento e manutenção de software para robôs humanoides.
 
-⚓ JORNADA ATUAL
+EXPERIÊNCIA EM ROBÓTICA
 
-RoboFEI Humanoide — FEI
+RoboFEI Humanoide · FEI
 
-Desenvolvimento e manutenção de software para robôs humanoides, envolvendo movimento, estabilidade, controle e desempenho.
-
-<sub>CONQUISTA RECENTE</sub>
+Desenvolvimento e manutenção de software para robôs humanoides, com foco em movimento, estabilidade, controle e desempenho.
 
 2º lugar — CBR Petrobras 2026
 
 Humanoid KidSize · RoboFEI
 
-🗺️ MAPA DE EXPLORAÇÃO
+PROJETOS
 
-01. Robótica humanoide
+Humanoid Web Dictionary
 
-Desenvolvimento de software para robôs humanoides e investigação de movimento e estabilidade.
+Aplicação desenvolvida com React e anime.js para apresentar o robô humanoide e seus movimentos.
 
-02. Desenvolvimento web
+Ver repositório →
 
-Aplicações web, interfaces interativas e sistemas integrados a bancos de dados.
+Plataforma web e aplicativo acadêmico
 
-03. Aplicações e sistemas
+Projeto voltado ao apoio de pessoas em tratamento de câncer, utilizando tecnologias web, Java, PHP, MySQL e APIs.
 
-Projetos acadêmicos envolvendo Java, PHP, MySQL e integração com APIs.
+TECNOLOGIAS
 
-🧰 FERRAMENTAS DA TRIPULAÇÃO
+Programação
 
-Linguagens
-
-<p>
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,php&theme=dark"/>
-</p>
 
-Desenvolvimento web e dados
+Web e banco de dados
 
-<p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql,postgres,mongodb&theme=dark"/>
-</p>
 
 Sistemas e robótica
 
-<p>
 <img src="https://skillicons.dev/icons?i=linux,arduino,ros,git,github,vscode&theme=dark"/>
-</p>
 
-<sub>OUTRAS FERRAMENTAS</sub>
+<img src="https://img.shields.io/badge/CISCO%20PACKET%20TRACER-26394A?style=flat-square&logo=cisco&logoColor=F0B36B"/>
 
-Cisco Packet Tracer
-
-🌊 ROTA DE CONTRIBUIÇÕES
+ATIVIDADE NO GITHUB
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=viniciusssjbk&bg_color=ffffff00&color=24566B&line=E58A4A&point=E58A4A&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"/>
+<a href="https://github.com/viniciusssjbk"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=viniciusssjbk&show_icons=true&hide_border=true&bg_color=101E2A&title_color=F0B36B&icon_color=D77C68&text_color=DCCFC3"/> </a>
+
+<a href="https://github.com/viniciusssjbk"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=101E2A&title_color=F0B36B&text_color=DCCFC3"/> </a>
 
 </div>
 
 <div align="center">
 
-THE ADVENTURE NEVER ENDS.
-
-Continue explorando. Continue criando. Continue descobrindo.
+Beyond the horizon, there is always something to discover.
 
 <br/>
 
 <a href="https://viniciusssjbk.github.io/">
-<strong>CONHEÇA MEU PORTFÓLIO ↗</strong>
+<strong>EXPLORE MY PORTFOLIO →</strong>
 </a>
 
 <br/><br/>
 
-<sub>VINICIUS SANTOS · GRAND LINE · 2026</sub>
+<sub>VINICIUS SANTOS · 2026</sub>
 
 </div>
