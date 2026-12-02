@@ -96,10 +96,16 @@ Sistemas e robótica
 
 <div align="center">
 
-THE JOURNEY CONTINUES...
-
-Nem todo conhecimento está nos mapas. Algumas descobertas começam quando decidimos explorar.
-
 <br/>
 
-<a href="https://viniciusssjbk.github.io/"> <img src="htt
+<a href="https://viniciusssjbk.github.io/"> <img src="https://img.shields.io/badge/ENTRAR%20NO%20MEU%20PORTFÓLIO-263F4B?style=for-the-badge&logo=googlechrome&logoColor=white"/> </a>
+
+<br/><br/>
+
+<img src="https://media1.tenor.com/m/POLpGS7bLxUAAAAd/hollow-knight.gif" width="230" alt="Hollow Knight"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:263F4B,100:080D16" width="100%"/>
+
+</div>
