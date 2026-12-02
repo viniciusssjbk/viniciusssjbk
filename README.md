@@ -56,20 +56,6 @@ Sistemas e robótica
 
 </div>
 
-III — EXPEDIÇÕES
-
-<div align="center">
-
-<a href="https://github.com/viniciusssjbk">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=viniciusssjbk&show_icons=true&hide_border=true&bg_color=0B1118&title_color=8BBAC4&icon_color=8BBAC4&text_color=D6DEDE&ring_color=8BBAC4" />
-</a>
-
-<a href="https://github.com/viniciusssjbk">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=0B1118&title_color=8BBAC4&text_color=D6DEDE" />
-</a>
-
-</div>
-
 <div align="center">
 
 THE JOURNEY DOES NOT END HERE.
