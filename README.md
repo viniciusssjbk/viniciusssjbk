@@ -86,26 +86,3 @@ Sistemas e robótica
 
 </div>
 
-📜 REGISTROS DE EXPLORAÇÃO
-
-<div align="center">
-
-<a href="https://github.com/viniciusssjbk"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=viniciusssjbk&show_icons=true&hide_border=true&bg_color=0B1118&title_color=8BBAC4&icon_color=8BBAC4&text_color=D6DEDE"/> </a> <a href="https://github.com/viniciusssjbk"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=0B1118&title_color=8BBAC4&text_color=D6DEDE"/> </a>
-
-</div>
-
-<div align="center">
-
-<br/>
-
-<a href="https://viniciusssjbk.github.io/"> <img src="https://img.shields.io/badge/ENTRAR%20NO%20MEU%20PORTFÓLIO-263F4B?style=for-the-badge&logo=googlechrome&logoColor=white"/> </a>
-
-<br/><br/>
-
-<img src="https://media1.tenor.com/m/POLpGS7bLxUAAAAd/hollow-knight.gif" width="230" alt="Hollow Knight"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:263F4B,100:080D16" width="100%"/>
-
-</div>
