@@ -1,79 +1,93 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<a href="https://viniciusssjbk.github.io/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0B1020,100:4C1D95&text=VINICIUS%20SANTOS%20DE%20OLIVEIRA&fontSize=48&fontColor=EDE9FE&animation=fadeIn&fontAlignY=38&desc=EXPLORANDO%20O%20DESCONHECIDO&descSize=17&descColor=60A5FA&descAlignY=58" width="100%" alt="Vinicius Santos — Explorando o desconhecido" />
-</a>
+\<a href="[https://viniciusssjbk.github.io/](https://viniciusssjbk.github.io/)">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080D16,50:142B3A,100:263F4B&text=VINICIUS%20SANTOS%20DE%20OLIVEIRA&fontSize=38&fontColor=E5E9E8&animation=fadeIn&fontAlignY=38&desc=EXPLORANDO%20O%20DESCONHECIDO&descSize=16&descColor=8BBAC4&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&height=260\&color=0:080D16,50:142B3A,100:263F4B\&text=VINICIUS%20SANTOS%20DE%20OLIVEIRA\&fontSize=38\&fontColor=E5E9E8\&animation=fadeIn\&fontAlignY=38\&desc=EXPLORANDO%20O%20DESCONHECIDO\&descSize=16\&descColor=8BBAC4\&descAlignY=58)" width="100%" alt="Vinicius Santos"/>
+\</a>
 
 ### COMPUTER SCIENCE · ROBOTICS · SCIENTIFIC EXPLORATION
 
-*A imaginação é mais importante que o conhecimento. O conhecimento é limitado, enquanto a imaginação abraça o mundo inteiro.*
-<br>-Albert Einstein
+*“A imaginação é mais importante que o conhecimento. O conhecimento é limitado, enquanto a imaginação abraça o mundo inteiro.”*
 
-<p>
-  <a href="https://viniciusssjbk.github.io/">
-    <img src="https://img.shields.io/badge/PORTFÓLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://github.com/viniciusssjbk">
-    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=EDE9FE" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/vinicius-santos-4654a2320/">
-    <img src="https://img.shields.io/badge/LINKEDIN-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+— Albert Einstein
 
-</div>
+\<br/>
+
+\<a href="[https://viniciusssjbk.github.io/](https://viniciusssjbk.github.io/)">   \<img src="[https://img.shields.io/badge/PORTFÓLIO-263F4B?style=for-the-badge&logo=googlechrome&logoColor=E5E9E8](https://img.shields.io/badge/PORTFÓLIO-263F4B?style=for-the-badge\&logo=googlechrome\&logoColor=E5E9E8)" /> \</a> \<a href="[https://github.com/viniciusssjbk](https://github.com/viniciusssjbk)">   \<img src="[https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=E5E9E8](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge\&logo=github\&logoColor=E5E9E8)" /> \</a> \<a href="[https://www.linkedin.com/in/vinicius-santos-4654a2320/](https://www.linkedin.com/in/vinicius-santos-4654a2320/)">   \<img src="[https://img.shields.io/badge/LINKEDIN-244653?style=for-the-badge&logo=linkedin&logoColor=E5E9E8](https://img.shields.io/badge/LINKEDIN-244653?style=for-the-badge\&logo=linkedin\&logoColor=E5E9E8)" /> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=8BBAC4](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=8BBAC4)" width="55%"/>
+
+\</div>
 
 ---
 
-## `01 — Sobre mim`
+## `I — O VIAJANTE`
 
 Sou estudante de **Ciência da Computação na FEI**, com formação técnica em Informática para Internet pela ETEC Lauro Gomes.
 
 Minha curiosidade está em compreender como sistemas complexos funcionam — desde os modelos matemáticos que descrevem o movimento de um robô até o software que transforma esses modelos em comportamento observável.
 
-Atualmente, faço parte do **RoboFEI Humanoide**, onde tenho contato com desenvolvimento e manutenção de software para robótica. Essa experiência também alimenta meu interesse por análise de movimento, controle, simulação e investigação de problemas por meio de experimentos.
+Atualmente, faço parte do **RoboFEI Humanoide**, onde tenho contato com desenvolvimento e manutenção de software para robótica.
 
-## `02 — Ferramentas de investigação`
+Essa experiência também alimenta meu interesse por análise de movimento, controle, simulação e investigação de problemas por meio de experimentos.
 
-<div align="center">
+## `II — FERRAMENTAS DO REINO`
+
+\<div align="center">
 
 **Programação**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,php&theme=dark" alt="Python, C++, Java, JavaScript e PHP" />
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,php&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,js,php\&theme=dark)" />
+
+\<br/>\<br/>
 
 **Web e dados**
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql,postgres,mongodb&theme=dark" alt="HTML, CSS, Bootstrap, MySQL, PostgreSQL e MongoDB" />
+\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,mysql,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=html,css,bootstrap,mysql,postgres,mongodb\&theme=dark)" />
+
+\<br/>\<br/>
 
 **Sistemas e robótica**
 
-<img src="https://skillicons.dev/icons?i=linux,arduino,ros,git,github,vscode&theme=dark" alt="Linux, Arduino, ROS, Git, GitHub e VS Code" />
+\<img src="[https://skillicons.dev/icons?i=linux,arduino,ros,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,arduino,ros,git,github,vscode\&theme=dark)" />
 
-<br />
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-111827?style=flat-square&amp;logo=cisco&amp;logoColor=60A5FA"  alt="Cisco Packet Tracer"/>
+\<img src="[https://img.shields.io/badge/CISCO%20PACKET%20TRACER-263F4B?style=flat-square&logo=cisco&logoColor=8BBAC4](https://img.shields.io/badge/CISCO%20PACKET%20TRACER-263F4B?style=flat-square\&logo=cisco\&logoColor=8BBAC4)" />
 
-</div>
+\</div>
 
-## `03 — Atividade no GitHub`
+## `III — EXPEDIÇÕES`
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/viniciusssjbk">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=D1D5DB" alt="Linguagens mais usadas" />
-</a>
+\<a href="[https://github.com/viniciusssjbk](https://github.com/viniciusssjbk)">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=viniciusssjbk&show_icons=true&hide_border=true&bg_color=0B1118&title_color=8BBAC4&icon_color=8BBAC4&text_color=D6DEDE&ring_color=8BBAC4](https://github-readme-stats.vercel.app/api?username=viniciusssjbk\&show_icons=true\&hide_border=true\&bg_color=0B1118\&title_color=8BBAC4\&icon_color=8BBAC4\&text_color=D6DEDE\&ring_color=8BBAC4)" />
+\</a>
 
-</div>
+\<a href="[https://github.com/viniciusssjbk](https://github.com/viniciusssjbk)">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=0B1118&title_color=8BBAC4&text_color=D6DEDE](https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk\&layout=compact\&hide_border=true\&bg_color=0B1118\&title_color=8BBAC4\&text_color=D6DEDE)" />
+\</a>
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
+### THE JOURNEY DOES NOT END HERE.
 
-<a href="https://viniciusssjbk.github.io/">
-  <img src="https://img.shields.io/badge/EXPLORAR%20MEU%20PORTFÓLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar meu portfólio" />
-</a>
+*O conhecimento é um reino sem fronteiras.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:4C1D95,100:0B1020" width="100%" alt="Rodapé roxo e azul-noite" />
+\<br/>
 
-</div>
+\<a href="[https://viniciusssjbk.github.io/](https://viniciusssjbk.github.io/)">
+&#x20; \<img src="[https://img.shields.io/badge/ENTRAR%20NO%20MEU%20PORTFÓLIO-263F4B?style=for-the-badge&logo=googlechrome&logoColor=E5E9E8](https://img.shields.io/badge/ENTRAR%20NO%20MEU%20PORTFÓLIO-263F4B?style=for-the-badge\&logo=googlechrome\&logoColor=E5E9E8)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:263F4B,100:080D16](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:263F4B,100:080D16)" width="100%" />
+
+\</div>
