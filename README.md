@@ -19,7 +19,7 @@
 </td>
 <td width="37%" align="center" valign="middle">
 
-<img src="fundo_hollow.jpg width="100%" alt="Cavaleiro de Hollow Knight sob a chuva"/>
+<img src="fundo_hollow.jpg" width="100%" alt="Cavaleiro de Hollow Knight"/>
 
 </td>
 </tr>
