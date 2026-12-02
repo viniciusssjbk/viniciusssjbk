@@ -1,152 +1,103 @@
- <div align="center">
+<div align="center">
 
-<img src="https://kotaku.com/app/uploads/2020/04/jlo3gcsboe8nocso55wr.jpg" width="100%" alt="Midgar — Final Fantasy VII Remake"/>
+<a href="https://gifs.alphacoders.com/gifs/view/35055">
+<img src="https://giffiles.alphacoders.com/350/35055.gif" width="100%" alt="Monkey D. Luffy — One Piece"/>
+</a>
 
 <br/>
 
-<h1>VINICIUS SANTOS</h1>
+VINICIUS SANTOS DE OLIVEIRA
 
-<p>
-  <sub>COMPUTER SCIENCE &nbsp; / &nbsp; ROBOTICS &nbsp; / &nbsp; SOFTWARE DEVELOPMENT</sub>
-</p>
+COMPUTER SCIENCE · ROBOTICS · EXPLORATION
 
-<p>
-  <a href="https://viniciusssjbk.github.io/">PORTFOLIO</a>
-  &nbsp; ◆ &nbsp;
-  <a href="https://github.com/viniciusssjbk">GITHUB</a>
-  &nbsp; ◆ &nbsp;
-  <a href="https://www.linkedin.com/in/vinicius-santos-4654a2320/">LINKEDIN</a>
-</p>
+Um mundo inteiro para descobrir. Infinitas possibilidades para construir.
 
-<sub>INDEPENDENT PROFILE // SECTOR 07 // FEI</sub>
+<br/>
+
+PORTFÓLIO　·　GITHUB　·　LINKEDIN
 
 </div>
 
-01 — PERSONNEL RECORD
+🧭 DIÁRIO DE BORDO
 
 Sou estudante de Ciência da Computação na FEI, com formação técnica em Informática para Internet pela ETEC Lauro Gomes.
 
-Tenho interesse em compreender como sistemas complexos funcionam, investigando desde modelos matemáticos e algoritmos até o comportamento de sistemas físicos.
+Gosto de entender como as coisas funcionam, investigar problemas e transformar ideias em soluções. Meus interesses passam por programação, matemática, robótica, inteligência artificial e exploração científica.
 
-Atualmente, faço parte da RoboFEI Humanoide, onde trabalho com desenvolvimento e manutenção de software para robótica.
+Atualmente, faço parte da RoboFEI Humanoide, participando do desenvolvimento e da manutenção de software para robótica.
 
-02 — ACTIVE OPERATIONS
+⚓ JORNADA ATUAL
 
-<table>
-<tr>
-<td width="25%" align="center">
-<img src="https://skillicons.dev/icons?i=ros&theme=dark" width="46"/>
-<br/><sub>ROBOTICS</sub>
-</td>
-<td>
-
-ROBOFEI HUMANOID
+RoboFEI Humanoide — FEI
 
 Desenvolvimento e manutenção de software para robôs humanoides, envolvendo movimento, estabilidade, controle e desempenho.
 
-<sub>RESULT // 2ND PLACE — CBR PETROBRAS 2026 · HUMANOID KIDSIZE</sub>
+<sub>CONQUISTA RECENTE</sub>
 
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=react&theme=dark" width="46"/>
-<br/><sub>WEB SYSTEMS</sub>
-</td>
-<td>
+2º lugar — CBR Petrobras 2026
 
-HUMANOID WEB DICTIONARY
+Humanoid KidSize · RoboFEI
 
-Aplicação desenvolvida com React e anime.js, explorando apresentação visual e animação de movimentos de um robô humanoide.
+🗺️ MAPA DE EXPLORAÇÃO
 
-<a href="https://github.com/viniciusssjbk/Robo_humanoide_webe"><sub>ACCESS PROJECT →</sub></a>
+01. Robótica humanoide
 
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=php,java&theme=dark" width="46"/>
-<br/><sub>APPLICATIONS</sub>
-</td>
-<td>
+Desenvolvimento de software para robôs humanoides e investigação de movimento e estabilidade.
 
-ACADEMIC WEB & APP PROJECT
+02. Desenvolvimento web
 
-Desenvolvimento de uma plataforma web e aplicativo de apoio a pessoas em tratamento de câncer, com PHP, Java, MySQL e APIs.
+Aplicações web, interfaces interativas e sistemas integrados a bancos de dados.
 
-</td>
-</tr>
-</table>
+03. Aplicações e sistemas
 
-03 — EQUIPMENT / MATERIA
+Projetos acadêmicos envolvendo Java, PHP, MySQL e integração com APIs.
 
-<table>
-<tr>
-<td width="24%">
+🧰 FERRAMENTAS DA TRIPULAÇÃO
 
-PROGRAMMING
+Linguagens
 
-</td>
-<td>
-
+<p>
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,php&theme=dark"/>
+</p>
 
-</td>
-</tr>
-<tr>
-<td>
+Desenvolvimento web e dados
 
-WEB & DATA
-
-</td>
-<td>
-
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql,postgres,mongodb&theme=dark"/>
+</p>
 
-</td>
-</tr>
-<tr>
-<td>
+Sistemas e robótica
 
-SYSTEMS
-
-</td>
-<td>
-
+<p>
 <img src="https://skillicons.dev/icons?i=linux,arduino,ros,git,github,vscode&theme=dark"/>
+</p>
 
-</td>
-</tr>
-</table>
-
-<sub>ADDITIONAL EQUIPMENT</sub>
+<sub>OUTRAS FERRAMENTAS</sub>
 
 Cisco Packet Tracer
 
-04 — NETWORK ACTIVITY
+🌊 ROTA DE CONTRIBUIÇÕES
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=viniciusssjbk&bg_color=0d1724&color=b6c8d8&line=70c9a1&point=d8e8f0&area=true&hide_border=true&custom_title=DEVELOPMENT%20LOG" width="100%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=viniciusssjbk&bg_color=ffffff00&color=24566B&line=E58A4A&point=E58A4A&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"/>
 
 </div>
 
 <div align="center">
 
-<sub>THE PLANET'S FUTURE IS IN OUR HANDS.</sub>
+THE ADVENTURE NEVER ENDS.
+
+Continue explorando. Continue criando. Continue descobrindo.
+
+<br/>
+
+<a href="https://viniciusssjbk.github.io/">
+<strong>CONHEÇA MEU PORTFÓLIO ↗</strong>
+</a>
 
 <br/><br/>
 
-<img src="https://media2.giphy.com/media/kHZnDrxqOE8fL2IFz2/giphy.gif" width="260" alt="Cloud Strife — Final Fantasy VII Remake"/>
-
-<br/><br/>
-
-END OF TRANSMISSION
-
-<sub>VINICIUS SANTOS // 2026</sub>
-
-<br/><br/>
-
-<a href="https://viniciusssjbk.github.io/">EXPLORE PORTFOLIO ↗</a>
+<sub>VINICIUS SANTOS · GRAND LINE · 2026</sub>
 
 </div>
