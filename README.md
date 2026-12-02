@@ -2,7 +2,7 @@
 <tr>
 <td width="63%" valign="middle">
 
-<h1>VINICIUS SANTOS</h1>
+<h1>VINICIUS SANTOS DE OLIVEIRA</h1>
 
 <strong>COMPUTER SCIENCE · ROBOTICS · EXPLORATION</strong>
 
@@ -19,7 +19,7 @@
 </td>
 <td width="37%" align="center" valign="middle">
 
-<img src="fundo_02.jpg" width="100%" alt="Hollow Knight animated"/>
+<img src="fundo_01.jpg" width="100%" alt="Hollow Knight animated"/>
 
 </td>
 </tr>
