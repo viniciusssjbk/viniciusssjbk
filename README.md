@@ -19,7 +19,7 @@
 </td>
 <td width="37%" align="center" valign="middle">
 
-<img src="https://media1.tenor.com/m/POLpGS7bLxUAAAAd/hollow-knight.gif" width="100%" alt="Cavaleiro de Hollow Knight sob a chuva"/>
+<img src="tenor.gif" width="100%" alt="Cavaleiro de Hollow Knight sob a chuva"/>
 
 </td>
 </tr>
