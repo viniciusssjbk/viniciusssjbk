@@ -25,7 +25,7 @@
 ```text
 ╔══════════════════════════════════════════════════════════════╗
 ║  TRIPULANTE ........ Vinicius Santos                         ║
-║  ORIGEM ............ Terra · São Paulo, Brasil               ║
+║  ORIGEM ............ São Paulo, Brasil                       ║
 ║  MISSÃO ............ Entender como sistemas complexos        ║
 ║                      funcionam e construir os próprios       ║
 ║  NAVE .............. RoboFEI Humanoide                       ║
@@ -35,8 +35,6 @@
 ║  STATUS ............ ● EM ÓRBITA · PRONTO PARA A PRÓXIMA     ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
-
-Me interesso por programação, matemática, robótica e tudo que fica na fronteira entre o que já sabemos e o que ainda falta descobrir. Hoje faço parte da **RoboFEI Humanoide**, desenvolvendo e mantendo o software que faz robôs andarem, se equilibrarem e jogarem futebol.
 
 <br/>
 
