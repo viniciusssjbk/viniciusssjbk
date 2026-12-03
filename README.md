@@ -71,20 +71,6 @@ Projetos acadêmicos com web, aplicações, bancos de dados e integração entre
 
 <br/>
 
-<div align="center">
-
-### ◢ &nbsp; T R A J E T Ó R I A &nbsp; ◣
-
-</div>
-
-```text
-   TERRA ──────► ETEC ──────────► FEI ──────────► ROBOFEI ──────────► ?
-   (início)      Informática      Ciência da       Humanoide ·        horizonte
-                 p/ Internet      Computação       2º lugar CBR       de eventos
-                                                   Petrobras 2026
-```
-
-<br/>
 
 <div align="center">
 
@@ -111,23 +97,6 @@ Projetos acadêmicos com web, aplicações, bancos de dados e integração entre
 <br/>
 
 <div align="center">
-
-### ◢ &nbsp; T E L E M E T R I A &nbsp; ◣
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=viniciusssjbk&show_icons=true&hide_border=true&bg_color=05070A&title_color=F2C56B&icon_color=C9822B&text_color=F5E6C8&ring_color=C9822B" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusssjbk&layout=compact&hide_border=true&bg_color=05070A&title_color=F2C56B&text_color=F5E6C8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=viniciusssjbk&hide_border=true&background=05070A&stroke=3B2A14&ring=C9822B&fire=F2C56B&currStreakNum=F5E6C8&sideNums=F5E6C8&currStreakLabel=F2C56B&sideLabels=C9822B&dates=8BBAC4" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub>`... - .- -.--` &nbsp;·&nbsp; a gravidade é a única coisa que atravessa dimensões, e o código também</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F2C56B,45:C9822B,75:3B2A14,100:05070A&section=footer&reversal=true" width="100%"/>
 
